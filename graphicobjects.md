@@ -32,9 +32,9 @@ gauge(image, topleft, bottomright)
 ### Constructor:
 Dial(image, topleft, dialsize)
 
-## BarMulti
+## Bar
 ### Constructor
-BarMulti(image, topleft, bottomright, barcount)
+Bar(image, topleft, bottomright, barcount)
 
 ### Methods
 set_title(text)
