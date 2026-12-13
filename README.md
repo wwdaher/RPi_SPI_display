@@ -4,6 +4,9 @@ Python code for SPI display for Raspberry Pi
 This turns a standard 2.4" TFT 320x240 display into a system activity
 monitor for a Raspberry Pi. Testing was done with "2.4 TFT SPI 240*320 V1.2", "JC2432S024". The STL file to print a front panel to hold this display and fits into the Fractal Designs North Pi case is also included.
 
+<img width="288" height="400" alt="image" src="https://github.com/user-attachments/assets/0aa0793e-474b-4085-a91b-edecfe89d91a" />
+
+
 ## Hardware
 - print the Fractal Designs case
 - modify the case so that the wires connecting the screen can reach over the top fan and be attached to the GPIO pins (a Dremel tool is handy)
